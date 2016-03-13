@@ -1,0 +1,2 @@
+Welcome to the CES-22 wiki!
+O polimorfismo ajuda na manutenção de software pois permite que as subclasses de uma classe possam ter características diferentes. Por exemplo, imaginemos um programa que tem como classe Moto. Nessa loja, entretando, existem várias marcas de moto e cada marca teve um reajuste de preço diferente. Graças ao polimorfismo podemos criar um método na classe Moto chama reajuste() e cada objeto pode usar o método de maneira diferente, ou seja, Yamaha.reajuste() será diferente de Honda.reajuste() e assim por diante.
